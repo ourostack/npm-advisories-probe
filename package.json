@@ -1,0 +1,11 @@
+{
+  "name": "npm-advisories-probe",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "async": "2.6.4"
+  },
+  "overrides": {
+    "lodash": "4.17.15"
+  }
+}
